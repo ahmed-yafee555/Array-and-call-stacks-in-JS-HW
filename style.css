@@ -1,0 +1,53 @@
+p#array{
+    color: red;
+    font-family: cursive;
+    font-size: 30px;
+}
+h1{
+ 
+    color: rgb(145, 75, 13);
+}
+p#array2{
+    
+    color: black;
+    font-size: 30px;
+    font-family: fantasy;
+}
+p#join{
+    font-size: 30px;
+    font-family: monospace;
+    color: rgb(26, 78, 201);
+}
+body{
+    background-color: bisque;
+}
+p#pop1{
+    color: rgb(16, 188, 44);
+    font-size: 30px;
+    font-family: sans-serif;
+}
+p#pop2 {
+    color: rgb(20, 163, 206);
+    font-size: 30px;
+    font-family: sans-serif;
+}
+p#finf {
+    color: rgb(107, 25, 208);
+    font-size: 30px;
+    font-family: sans-serif;
+}
+p#HW1{
+    color: rgb(231, 12, 255);
+    font-size: 30px;
+    font-family: fantasy;
+}
+p#HW2{
+    color: rgb(4, 173, 83);
+    font-size: 30px;
+    font-family: cursive;
+}
+p#HW3 {
+    color: rgb(226, 36, 15);
+    font-size: 30px;
+    font-family: cursive;
+}
